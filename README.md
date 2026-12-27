@@ -1,3 +1,13 @@
+
+
+https://github.com/user-attachments/assets/23773ec2-e215-4f1a-838e-ef776233e371
+
+
+
+
+
+
+
 # stm32-smart-door-lock
 # STM32 Smart Door Lock Security System
 
